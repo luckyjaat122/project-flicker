@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0b10;
+  --fg: #f6f7fb;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  color: var(--fg);
+  background: radial-gradient(1200px 800px at 10% 10%, rgba(122,44,255,0.15), transparent),
+              radial-gradient(1000px 600px at 90% 20%, rgba(45,187,255,0.12), transparent),
+              #0b0b10;
+}
+
+a { @apply text-neonBlue hover:text-neonPurple; }

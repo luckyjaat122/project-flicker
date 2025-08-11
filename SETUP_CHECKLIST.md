@@ -1,0 +1,7 @@
+- Install deps: `npm i`
+- Copy `.env.local.example` to `.env.local` and fill values
+- Create Supabase project; run `supabase/migration.sql`
+- Seed: `npm run seed`
+- Set Stripe webhook to `<your-host>/api/webhooks/stripe`; copy `STRIPE_WEBHOOK_SECRET`
+- Run dev: `npm run dev`
+- Deploy to Vercel; set all env vars; add Stripe webhook to production URL
